@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Gatheru — Software & AI Engineer | IT Support</title>
+  <meta name="description" content="Personal portfolio of James Gatheru — Software & AI Engineer and IT Support Specialist." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            mintBg: '#F4F8F6',
+            mintSurface: '#F7FAF8',
+            forest: '#133C2E',
+            forestHover: '#0E2E23',
+            sage: '#4A635A',
+            sageMuted: '#647C73',
+            sageBorder: '#E2ECE7',
+            emeraldAccent: '#10B981',
+            emeraldBright: '#00E676',
+            tagBg: '#EDF3F0',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            body: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base editorial refinements */
+    html {
+      scroll-behavior: smooth;
+      background-color: #F4F8F6;
+      color: #133C2E;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      background-color: #F4F8F6;
+      color: #133C2E;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Smooth tab panel fade-in */
+    @keyframes panelFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .tab-panel-animate {
+      animation: panelFadeIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Modal backdrop & dialog transition */
+    .modal-backdrop {
+      transition: opacity 0.2s ease;
+    }
+
+    .modal-card {
+      transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F4F8F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #C7D7CF;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #9DB6AA;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-forest selection:text-white">
+
+  <!-- Main Page Container -->
+  <div class="w-full max-w-[1040px] mx-auto px-5 sm:px-8 md:px-10 pt-6 sm:pt-8 pb-10">
+
+    <!-- ==================== HEADER NAVIGATION ==================== -->
+    <header class="w-full">
+      <div class="flex items-center justify-between pb-5 border-b border-sageBorder">
+        <!-- Brand Wordmark -->
+        <a href="#" class="text-lg sm:text-[19px] font-semibold tracking-tight text-forest hover:opacity-85 transition-opacity">
+          Jgatheru
+        </a>
+
+        <!-- Right Actions: Contact Link & Download CV Button -->
+        <div class="flex items-center gap-5 sm:gap-8">
+          <button
+            type="button"
+            id="openContactBtn"
+            aria-haspopup="dialog"
+            class="group inline-flex items-center gap-3 sm:gap-5 text-sm sm:text-[15px] font-medium text-forest pb-1.5 border-b border-forest/80 hover:border-forest transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-forest/40 rounded-t-sm"
+          >
+            <span>Contact</span>
+            <svg class="w-3.5 h-3.5 text-forest transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <!-- Direct CV Download Button (Place James_Gatheru_CV.pdf in your site root / public folder) -->
+          <a
+            href="/James_Gatheru_CV.pdf"
+            download="James_Gatheru_CV.pdf"
+            id="downloadCvBtn"
+            class="inline-flex items-center justify-center bg-forest hover:bg-forestHover active:scale-[0.99] text-white text-xs sm:text-[13.5px] font-medium px-5 sm:px-7 py-2.5 sm:py-3 rounded-md shadow-xs transition-all duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-forest"
+          >
+            Download CV
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== HERO & TECH STACK SECTION ==================== -->
+    <main class="mt-10 sm:mt-14">
+      <section aria-labelledby="hero-heading">
+        <!-- Role Subheadline -->
+        <p class="text-sm sm:text-[15px] font-normal text-sage tracking-normal">
+          Software &amp; AI Engineer | IT Support
+        </p>
+
+        <!-- Display Name -->
+        <h1
+          id="hero-heading"
+          class="mt-2.5 text-4xl sm:text-6xl md:text-[68px] font-semibold text-forest tracking-[-0.03em] leading-[1.06]"
+        >
+          James Gatheru
+        </h1>
+
+        <!-- Accent Bar & Tagline -->
+        <div class="mt-6 sm:mt-7 flex items-center gap-3.5">
+          <span class="inline-block w-9 h-[3.5px] rounded-full bg-emeraldBright shrink-0" aria-hidden="true"></span>
+          <p class="text-base sm:text-[17px] font-normal text-forest/95">
+            Welcome to my humble library
+          </p>
+        </div>
+
+        <!-- Editorial Bio -->
+        <p class="mt-8 sm:mt-10 max-w-[740px] font-body text-[15px] sm:text-[16px] leading-[1.68] text-forest/90 font-normal">
+          I'm a software engineer with a Computer Science background and over three years of experience building software solutions and designing efficient, resilient IT infrastructure. I take pride in solving problems through thoughtful engineering and innovative methods.
+        </p>
+      </section>
+
+      <!-- Tech Stack Matrix -->
+      <section aria-labelledby="tech-stack-heading" class="mt-9 sm:mt-11">
+        <h2 id="tech-stack-heading" class="text-[13.5px] sm:text-[14px] font-semibold text-forest tracking-tight">
+          Tech Stack:
+        </h2>
+
+        <dl class="mt-4 sm:mt-5 space-y-3 sm:space-y-3.5 text-[13.5px] sm:text-[14px] font-body">
+          <!-- Row 1 -->
+          <div class="grid grid-cols-1 sm:grid-cols-[195px_1fr] gap-1 sm:gap-4 items-baseline">
+            <dt class="text-sageMuted font-normal">AI &amp; Machine Learning</dt>
+            <dd class="text-forest font-normal">PyTorch &middot; Hugging Face &middot; Embeddings &amp; Vectors</dd>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="grid grid-cols-1 sm:grid-cols-[195px_1fr] gap-1 sm:gap-4 items-baseline">
+            <dt class="text-sageMuted font-normal">Backend</dt>
+            <dd class="text-forest font-normal">Python &middot; JavaScript &middot; Java &middot; FastAPI &middot; Django &middot; Spring &middot; Next.js</dd>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="grid grid-cols-1 sm:grid-cols-[195px_1fr] gap-1 sm:gap-4 items-baseline">
+            <dt class="text-sageMuted font-normal">Frontend</dt>
+            <dd class="text-forest font-normal">React &middot; Next.js &middot; SvelteKit</dd>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="grid grid-cols-1 sm:grid-cols-[195px_1fr] gap-1 sm:gap-4 items-baseline">
+            <dt class="text-sageMuted font-normal">Databases</dt>
+            <dd class="text-forest font-normal">PostgreSQL &middot; MySQL &middot; Redis</dd>
+          </div>
+
+          <!-- Row 5 -->
+          <div class="grid grid-cols-1 sm:grid-cols-[195px_1fr] gap-1 sm:gap-4 items-baseline">
+            <dt class="text-sageMuted font-normal">Cloud &amp; DevOps</dt>
+            <dd class="text-forest font-normal">AWS &middot; GCP &middot; Azure &middot; Docker &middot; Terraform &middot; Kubernetes &middot; CI/CD</dd>
+          </div>
+
+          <!-- Row 6 -->
+          <div class="grid grid-cols-1 sm:grid-cols-[195px_1fr] gap-1 sm:gap-4 items-baseline">
+            <dt class="text-sageMuted font-normal">Automation</dt>
+            <dd class="text-forest font-normal">Python &middot; Bash &middot; PowerShell</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- ==================== PORTFOLIO TABBED CARD ==================== -->
+      <section aria-labelledby="portfolio-eyebrow" class="mt-12 sm:mt-14 bg-white rounded-xl border border-sageBorder/70 shadow-[0_1px_3px_rgba(19,60,46,0.03)] overflow-hidden">
+        <!-- Card Top Area & Tabs -->
+        <div class="pt-7 sm:pt-8">
+          <div class="px-5 sm:px-7">
+            <p id="portfolio-eyebrow" class="text-[11.5px] font-medium uppercase tracking-[0.08em] text-sageMuted">
+              PORTFOLIO
+            </p>
+          </div>
+
+          <!-- Tab Navigation Bar -->
+          <div role="tablist" aria-label="Portfolio sections" class="mt-5 px-5 sm:px-7 flex items-center gap-7 sm:gap-11 border-b border-sageBorder overflow-x-auto">
+            <button
+              type="button"
+              role="tab"
+              id="tab-projects"
+              aria-selected="true"
+              aria-controls="panel-projects"
+              data-tab="projects"
+              class="portfolio-tab relative pb-3.5 text-[14px] sm:text-[15px] font-semibold text-forest whitespace-nowrap transition-colors cursor-pointer focus:outline-none"
+            >
+              Projects
+              <span class="tab-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-forest rounded-full transition-opacity duration-200"></span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              id="tab-experience"
+              aria-selected="false"
+              aria-controls="panel-experience"
+              data-tab="experience"
+              class="portfolio-tab relative pb-3.5 text-[14px] sm:text-[15px] font-normal text-sageMuted hover:text-forest whitespace-nowrap transition-colors cursor-pointer focus:outline-none"
+            >
+              Experience
+              <span class="tab-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-forest rounded-full opacity-0 transition-opacity duration-200"></span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              id="tab-certifications"
+              aria-selected="false"
+              aria-controls="panel-certifications"
+              data-tab="certifications"
+              class="portfolio-tab relative pb-3.5 text-[14px] sm:text-[15px] font-normal text-sageMuted hover:text-forest whitespace-nowrap transition-colors cursor-pointer focus:outline-none"
+            >
+              Certifications
+              <span class="tab-indicator absolute bottom-0 left-0 right-0 h-[2px] bg-forest rounded-full opacity-0 transition-opacity duration-200"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Inner Content Container -->
+        <div class="px-3 sm:px-4 pb-5 sm:pb-6">
+          <div class="border-x border-b border-sageBorder/80 rounded-b-lg bg-white overflow-hidden">
+
+            <!-- ========== TAB 1: PROJECTS ========== -->
+            <div id="panel-projects" role="tabpanel" aria-labelledby="tab-projects" class="tab-panel tab-panel-animate">
+              <!-- Intro Strip -->
+              <div class="bg-mintSurface/90 px-4 sm:px-6 py-3.5 border-b border-sageBorder/70">
+                <p class="text-[12.5px] sm:text-[13px] text-sage font-body">
+                  A collection of some projects that i have worked on.
+                </p>
+              </div>
+
+              <!-- Project List -->
+              <div class="divide-y divide-sageBorder/70 px-4 sm:px-6">
+                <!-- Project 01 -->
+                <article class="py-5 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex items-start gap-4 sm:gap-6 max-w-xl">
+                    <span class="text-[11px] font-medium text-sageMuted pt-1.5 select-none">01</span>
+                    <div>
+                      <h3 class="text-[16px] sm:text-[18px] font-medium text-forest leading-snug">
+                        A Custom Transformer Model For Movie Sentiment Classification
+                      </h3>
+                      <p class="mt-1.5 text-[12px] sm:text-[12.5px] text-sageMuted font-body">
+                        Custom transformer &middot; Movie sentiment analysis
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3 sm:gap-4 pl-7 lg:pl-0 shrink-0">
+                    <span class="inline-flex items-center px-3 py-1 rounded-md bg-tagBg text-sage text-[11.5px] font-medium">
+                      Machine learning
+                    </span>
+                    <a
+                      href="https://github.com/jgatheru50/Movie-Sentiment-Analysis"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="group inline-flex items-center gap-2.5 bg-forest hover:bg-forestHover text-white text-[12.5px] font-medium px-4 py-2 rounded-md transition-colors"
+                    >
+                      <span>GitHub</span>
+                      <svg class="w-3 h-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- Project 02 -->
+                <article class="py-5 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex items-start gap-4 sm:gap-6 max-w-xl">
+                    <span class="text-[11px] font-medium text-sageMuted pt-1.5 select-none">02</span>
+                    <div>
+                      <h3 class="text-[16px] sm:text-[18px] font-medium text-forest leading-snug">
+                        Zowra Credit
+                      </h3>
+                      <p class="mt-1.5 text-[12px] sm:text-[12.5px] text-sageMuted font-body">
+                        A USSD based credit service
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3 sm:gap-4 pl-7 lg:pl-0 shrink-0">
+                    <span class="inline-flex items-center px-3 py-1 rounded-md bg-tagBg text-sage text-[11.5px] font-medium">
+                      Software Development
+                    </span>
+                    <a
+                      href="https://github.com/me12free/Zowra-Credit"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="group inline-flex items-center gap-2.5 bg-forest hover:bg-forestHover text-white text-[12.5px] font-medium px-4 py-2 rounded-md transition-colors"
+                    >
+                      <span>GitHub</span>
+                      <svg class="w-3 h-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- Project 03 -->
+                <article class="py-5 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex items-start gap-4 sm:gap-6 max-w-xl">
+                    <span class="text-[11px] font-medium text-sageMuted pt-1.5 select-none">03</span>
+                    <div>
+                      <h3 class="text-[16px] sm:text-[18px] font-medium text-forest leading-snug">
+                        Email Marketing Platform
+                      </h3>
+                      <p class="mt-1.5 text-[12px] sm:text-[12.5px] text-sageMuted font-body">
+                        An email campaign management platform &middot; Task Processing
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="flex items-center justify-between sm:justify-end gap-3 sm:gap-4 pl-7 lg:pl-0 shrink-0">
+                    <span class="inline-flex items-center px-3 py-1 rounded-md bg-tagBg text-sage text-[11.5px] font-medium">
+                      Backend Development
+                    </span>
+                    <a
+                      href="https://github.com/jgatheru50/Task-Processing-System-"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="group inline-flex items-center gap-2.5 bg-forest hover:bg-forestHover text-white text-[12.5px] font-medium px-4 py-2 rounded-md transition-colors"
+                    >
+                      <span>GitHub</span>
+                      <svg class="w-3 h-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- ========== TAB 2: EXPERIENCE ========== -->
+            <div id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" hidden class="tab-panel">
+              <!-- Intro Strip -->
+              <div class="bg-mintSurface/90 px-4 sm:px-6 py-3.5 border-b border-sageBorder/70">
+                <p class="text-[12.5px] sm:text-[13px] text-sage font-body">
+                  Hands-on experience across IT infrastructure, network administration, and clinical &amp; retail systems support.
+                </p>
+              </div>
+
+              <!-- Experience List -->
+              <div class="divide-y divide-sageBorder/70 px-4 sm:px-6">
+                <!-- Role 01 -->
+                <article class="py-6">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div class="flex items-start gap-4 sm:gap-6">
+                      <span class="text-[11px] font-medium text-sageMuted pt-1.5 select-none">01</span>
+                      <div>
+                        <h3 class="text-[16px] sm:text-[18px] font-medium text-forest leading-snug">
+                          IT Technician
+                        </h3>
+                        <p class="mt-1 text-[13px] text-sage font-medium">
+                          Destiny Chemist &middot; <span class="text-sageMuted font-normal">Nyeri, Kenya</span>
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="pl-7 sm:pl-0">
+                      <span class="inline-flex items-center px-3 py-1 rounded-md bg-tagBg text-forest text-[11.5px] font-medium">
+                        June 2025 &ndash; 2026
+                      </span>
+                    </div>
+                  </div>
+
+                  <ul class="mt-4 pl-7 sm:pl-11 space-y-2.5 text-[13.5px] leading-relaxed text-forest/85 font-body list-disc marker:text-emeraldAccent">
+                    <li>
+                      Delivered responsive, customer-facing technical support and maintained hardware systems to ensure smooth daily shop operations and minimize service disruptions.
+                    </li>
+                    <li>
+                      Spearheaded the migration to QuickBooks POS from a manual ledger system, optimizing system parameters to significantly reduce customer checkout wait times.
+                    </li>
+                    <li>
+                      Managed digital records, tracked IT inventory, and performed routine system troubleshooting to deliver an efficient and professional experience for walk-in clients.
+                    </li>
+                  </ul>
+                </article>
+
+                <!-- Role 02 -->
+                <article class="py-6">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div class="flex items-start gap-4 sm:gap-6">
+                      <span class="text-[11px] font-medium text-sageMuted pt-1.5 select-none">02</span>
+                      <div>
+                        <h3 class="text-[16px] sm:text-[18px] font-medium text-forest leading-snug">
+                          IT Intern
+                        </h3>
+                        <p class="mt-1 text-[13px] text-sage font-medium">
+                          Naro Moru Hospital &middot; <span class="text-sageMuted font-normal">Nyeri, Kenya</span>
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="pl-7 sm:pl-0">
+                      <span class="inline-flex items-center px-3 py-1 rounded-md bg-tagBg text-forest text-[11.5px] font-medium">
+                        Feb 2025 &ndash; May 2025
+                      </span>
+                    </div>
+                  </div>
+
+                  <ul class="mt-4 pl-7 sm:pl-11 space-y-2.5 text-[13.5px] leading-relaxed text-forest/85 font-body list-disc marker:text-emeraldAccent">
+                    <li>
+                      Administered and routinely patched an in-house Ubuntu Linux server and maintained the local area network (LAN), ensuring 99% uptime for critical hospital operations and systems.
+                    </li>
+                    <li>
+                      Provided comprehensive first-line technical support to clinical and non-clinical departments, promptly diagnosing and resolving hardware, software, and user-access helpdesk issues.
+                    </li>
+                    <li>
+                      Enforced hospital ICT security policies by managing user access permissions, applying endpoint protection updates, and safeguarding confidential patient healthcare information.
+                    </li>
+                    <li>
+                      Facilitated interactive training sessions for hospital staff to ensure the safe and effective adoption of new information systems, promoting adherence to cybersecurity and acceptable-use policies.
+                    </li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+
+            <!-- ========== TAB 3: CERTIFICATIONS ========== -->
+            <div id="panel-certifications" role="tabpanel" aria-labelledby="tab-certifications" hidden class="tab-panel">
+              <!-- Intro Strip -->
+              <div class="bg-mintSurface/90 px-4 sm:px-6 py-3.5 border-b border-sageBorder/70">
+                <p class="text-[12.5px] sm:text-[13px] text-sage font-body">
+                  Verified credentials and specialized technical certifications. Click &ldquo;View Certificate&rdquo; to inspect or verify online.
+                </p>
+              </div>
+
+              <!-- Certifications List -->
+              <div class="divide-y divide-sageBorder/70 px-4 sm:px-6">
+                <!-- Cert 01 -->
+                <article class="py-5 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex items-start gap-4 sm:gap-6 max-w-xl">
+                    <span class="text-[11px] font-medium text-sageMuted pt-1.5 select-none">01</span>
+                    <div>
+                      <div class="flex flex-wrap items-center gap-2">
+                        <h3 class="text-[16px] sm:text-[18px] font-medium text-forest leading-snug">
+                          Future AWS AI Programmer
+                        </h3>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-tagBg text-sage text-[11px] font-medium">
+                          Nanodegree
+                        </span>
+                      </div>
+                      <p class="mt-1.5 text-[12.5px] text-sageMuted font-body">
+                        Udacity &middot; Issued October 10, 2026
+                      </p>
+                      <p class="mt-1 text-[11.5px] text-sageMuted/85 font-mono">
+                        ID: cf800d3a-900d-11f1-afc4-4f259f81a109
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap items-center justify-start sm:justify-end gap-2.5 sm:gap-3 pl-7 lg:pl-0 shrink-0">
+                    <button
+                      type="button"
+                      data-cert-modal="cert-1"
+                      class="inline-flex items-center gap-2 px-3.5 py-2 rounded-md border border-sageBorder bg-mintSurface hover:bg-tagBg text-forest text-[12.5px] font-medium transition-colors cursor-pointer"
+                    >
+                      <svg class="w-3.5 h-3.5 text-sage" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M2.5 10C4.2 6.2 7 4.5 10 4.5C13 4.5 15.8 6.2 17.5 10C15.8 13.8 13 15.5 10 15.5C7 15.5 4.2 13.8 2.5 10Z" stroke="currentColor" stroke-width="1.5" />
+                        <circle cx="10" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5" />
+                      </svg>
+                      <span>View Certificate</span>
+                    </button>
+
+                    <a
+                      href="https://www.udacity.com/certificate/e/cf800d3a-900d-11f1-afc4-4f259f81a109"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="group inline-flex items-center gap-2 bg-forest hover:bg-forestHover text-white text-[12.5px] font-medium px-4 py-2 rounded-md transition-colors"
+                    >
+                      <span>Verify</span>
+                      <svg class="w-3 h-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+
+                <!-- Cert 02 -->
+                <article class="py-5 sm:py-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div class="flex items-start gap-4 sm:gap-6 max-w-xl">
+                    <span class="text-[11px] font-medium text-sageMuted pt-1.5 select-none">02</span>
+                    <div>
+                      <div class="flex flex-wrap items-center gap-2">
+                        <h3 class="text-[16px] sm:text-[18px] font-medium text-forest leading-snug">
+                          AWS AI Practitioner Challenge
+                        </h3>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-md bg-tagBg text-sage text-[11px] font-medium">
+                          Course Certificate
+                        </span>
+                      </div>
+                      <p class="mt-1.5 text-[12.5px] text-sageMuted font-body">
+                        Udacity (Part of Accenture) &middot; Issued April 20, 2026
+                      </p>
+                      <p class="mt-1 text-[11.5px] text-sageMuted/85 font-mono">
+                        ID: e339c046-3450-11f1-990e-d779a38b2f24
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="flex flex-wrap items-center justify-start sm:justify-end gap-2.5 sm:gap-3 pl-7 lg:pl-0 shrink-0">
+                    <button
+                      type="button"
+                      data-cert-modal="cert-2"
+                      class="inline-flex items-center gap-2 px-3.5 py-2 rounded-md border border-sageBorder bg-mintSurface hover:bg-tagBg text-forest text-[12.5px] font-medium transition-colors cursor-pointer"
+                    >
+                      <svg class="w-3.5 h-3.5 text-sage" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M2.5 10C4.2 6.2 7 4.5 10 4.5C13 4.5 15.8 6.2 17.5 10C15.8 13.8 13 15.5 10 15.5C7 15.5 4.2 13.8 2.5 10Z" stroke="currentColor" stroke-width="1.5" />
+                        <circle cx="10" cy="10" r="2.5" stroke="currentColor" stroke-width="1.5" />
+                      </svg>
+                      <span>View Certificate</span>
+                    </button>
+
+                    <a
+                      href="https://www.udacity.com/certificate/e/e339c046-3450-11f1-990e-d779a38b2f24"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="group inline-flex items-center gap-2 bg-forest hover:bg-forestHover text-white text-[12.5px] font-medium px-4 py-2 rounded-md transition-colors"
+                    >
+                      <span>Verify</span>
+                      <svg class="w-3 h-3 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MY PROFILES CARD ==================== -->
+      <section aria-labelledby="profiles-eyebrow" class="mt-8 sm:mt-10 bg-white rounded-xl border border-sageBorder/70 shadow-[0_1px_3px_rgba(19,60,46,0.03)] px-5 sm:px-7 py-7 sm:py-8">
+        <p id="profiles-eyebrow" class="text-[11.5px] font-medium uppercase tracking-[0.08em] text-sageMuted">
+          MY PROFILES
+        </p>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-7">
+          <!-- LinkedIn -->
+          <a
+            href="https://www.linkedin.com/in/jgatheru51/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-between pb-3.5 border-b border-sageBorder hover:border-forest transition-colors"
+          >
+            <span class="text-[15px] font-medium text-forest">LinkedIn</span>
+            <svg class="w-3.5 h-3.5 text-forest transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <!-- X / Twitter -->
+          <a
+            href="#"
+            class="group flex items-center justify-between pb-3.5 border-b border-sageBorder hover:border-forest transition-colors"
+          >
+            <span class="text-[15px] font-medium text-forest">X / Twitter</span>
+            <svg class="w-3.5 h-3.5 text-forest transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <!-- HuggingFace -->
+          <a
+            href="https://huggingface.co/iamsir"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-between pb-3.5 border-b border-sageBorder hover:border-forest transition-colors"
+          >
+            <span class="text-[15px] font-medium text-forest">HuggingFace</span>
+            <svg class="w-3.5 h-3.5 text-forest transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <!-- Kaggle -->
+          <a
+            href="https://www.kaggle.com/jgatheru"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group flex items-center justify-between pb-3.5 border-b border-sageBorder hover:border-forest transition-colors"
+          >
+            <span class="text-[15px] font-medium text-forest">Kaggle</span>
+            <svg class="w-3.5 h-3.5 text-forest transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+
+          <!-- LeetCode -->
+          <a
+            href="#"
+            class="group flex items-center justify-between pb-3.5 border-b border-sageBorder hover:border-forest transition-colors"
+          >
+            <span class="text-[15px] font-medium text-forest">LeetCode</span>
+            <svg class="w-3.5 h-3.5 text-forest transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="mt-8 pt-2 text-center">
+      <p class="text-[12px] text-forest/80 font-body">
+        &copy; 2026 James Gatheru
+      </p>
+    </footer>
+  </div>
+
+  <!-- ==================== CONTACT MODAL ==================== -->
+  <div
+    id="contactModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="contact-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4"
+  >
+    <!-- Backdrop -->
+    <div id="contactModalBackdrop" class="modal-backdrop fixed inset-0 bg-forest/35 backdrop-blur-[2px]"></div>
+
+    <!-- Modal Card -->
+    <div class="modal-card relative z-10 w-full max-w-md bg-white rounded-xl border border-sageBorder shadow-xl p-6 sm:p-7">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <p class="text-[11px] font-medium uppercase tracking-[0.08em] text-sageMuted">GET IN TOUCH</p>
+          <h2 id="contact-modal-title" class="mt-1 text-xl font-semibold text-forest">
+            Contact James Gatheru
+          </h2>
+        </div>
+        <button
+          type="button"
+          id="closeContactBtn"
+          aria-label="Close contact dialog"
+          class="p-1.5 rounded-lg text-sageMuted hover:text-forest hover:bg-mintSurface transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="mt-3 text-[13.5px] text-sage font-body leading-relaxed">
+        Available for Software Engineering, AI/ML, and IT Infrastructure &amp; Support opportunities.
+      </p>
+
+      <div class="mt-5 space-y-3">
+        <!-- Email Row -->
+        <div class="flex items-center justify-between gap-3 p-3.5 rounded-lg bg-mintSurface border border-sageBorder/80">
+          <div class="min-w-0">
+            <span class="block text-[11px] uppercase tracking-wider text-sageMuted">Email</span>
+            <a href="mailto:jgatheru51@gmail.com" class="text-[14px] font-medium text-forest hover:underline truncate block">
+              jgatheru51@gmail.com
+            </a>
+          </div>
+          <button
+            type="button"
+            data-copy-text="jgatheru51@gmail.com"
+            class="copy-btn shrink-0 px-3 py-1.5 rounded-md bg-white border border-sageBorder hover:border-forest text-[12px] font-medium text-forest transition-colors cursor-pointer"
+          >
+            Copy
+          </button>
+        </div>
+
+        <!-- Phone Row -->
+        <div class="flex items-center justify-between gap-3 p-3.5 rounded-lg bg-mintSurface border border-sageBorder/80">
+          <div class="min-w-0">
+            <span class="block text-[11px] uppercase tracking-wider text-sageMuted">Phone</span>
+            <a href="tel:+254705002109" class="text-[14px] font-medium text-forest hover:underline block">
+              +254 705002109
+            </a>
+          </div>
+          <button
+            type="button"
+            data-copy-text="+254 705002109"
+            class="copy-btn shrink-0 px-3 py-1.5 rounded-md bg-white border border-sageBorder hover:border-forest text-[12px] font-medium text-forest transition-colors cursor-pointer"
+          >
+            Copy
+          </button>
+        </div>
+
+        <!-- Location Row -->
+        <div class="flex items-center justify-between gap-3 p-3.5 rounded-lg bg-mintSurface border border-sageBorder/80">
+          <div>
+            <span class="block text-[11px] uppercase tracking-wider text-sageMuted">Location</span>
+            <span class="text-[14px] font-medium text-forest">Nyeri, Kenya</span>
+          </div>
+          <a
+            href="https://www.linkedin.com/in/jgatheru51/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 text-[12.5px] font-medium text-forest hover:underline"
+          >
+            <span>LinkedIn</span>
+            <svg class="w-3 h-3" viewBox="0 0 16 16" fill="none">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <a
+          href="mailto:jgatheru51@gmail.com?subject=Opportunity%20for%20James%20Gatheru"
+          class="w-full inline-flex items-center justify-center gap-2 bg-forest hover:bg-forestHover text-white text-[13.5px] font-medium py-2.5 px-4 rounded-md transition-colors"
+        >
+          <span>Send Direct Email</span>
+          <svg class="w-3.5 h-3.5" viewBox="0 0 16 16" fill="none">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CERTIFICATE PREVIEW MODAL ==================== -->
+  <div
+    id="certModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cert-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4"
+  >
+    <div id="certModalBackdrop" class="modal-backdrop fixed inset-0 bg-forest/40 backdrop-blur-[2px]"></div>
+
+    <div class="modal-card relative z-10 w-full max-w-2xl bg-white rounded-xl border border-sageBorder shadow-2xl overflow-hidden">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-sageBorder bg-mintSurface">
+        <div>
+          <p class="text-[11px] font-medium uppercase tracking-[0.08em] text-sageMuted">VERIFIED CREDENTIAL</p>
+          <h2 id="cert-modal-title" class="text-base sm:text-lg font-semibold text-forest">
+            Certificate Preview
+          </h2>
+        </div>
+        <button
+          type="button"
+          id="closeCertBtn"
+          aria-label="Close certificate preview"
+          class="p-1.5 rounded-lg text-sageMuted hover:text-forest hover:bg-white transition-colors cursor-pointer"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none">
+            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Certificate Visual Frame -->
+      <div class="p-5 sm:p-7 bg-mintBg">
+        <div class="relative bg-white border-2 border-forest/15 rounded-lg p-6 sm:p-9 shadow-xs overflow-hidden">
+          <!-- Decorative Corner Accent -->
+          <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-forest via-emeraldAccent to-forest"></div>
+
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+              <!-- Stylized Udacity U Emblem -->
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-forest text-white font-bold text-sm tracking-tight">
+                U
+              </span>
+              <div>
+                <span class="block text-xs font-bold tracking-[0.14em] text-forest uppercase">UDACITY</span>
+                <span id="certModalPartner" class="block text-[11px] text-sageMuted"></span>
+              </div>
+            </div>
+
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tagBg text-forest text-[11px] font-medium">
+              <span class="w-1.5 h-1.5 rounded-full bg-emeraldAccent"></span>
+              Verified Credential
+            </span>
+          </div>
+
+          <div class="mt-7 sm:mt-8">
+            <p id="certModalType" class="text-[11px] uppercase tracking-[0.12em] text-sageMuted font-medium">
+              Verified Certificate of Completion
+            </p>
+            <h3 id="certModalName" class="mt-1.5 text-2xl sm:text-3xl font-semibold text-forest tracking-tight">
+              Future AWS AI Programmer
+            </h3>
+
+            <p class="mt-5 text-xs text-sageMuted">Awarded to</p>
+            <p class="mt-0.5 text-xl sm:text-2xl font-semibold text-forest">
+              James Gatheru
+            </p>
+
+            <p id="certModalSummary" class="mt-4 text-[13px] text-sage font-body leading-relaxed max-w-lg">
+              Udacity has confirmed participation and successful completion of this program.
+            </p>
+          </div>
+
+          <div class="mt-8 pt-5 border-t border-sageBorder flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <p class="text-[11px] text-sageMuted">Issued Date</p>
+              <p id="certModalDate" class="text-[13px] font-medium text-forest mt-0.5">October 10, 2026</p>
+            </div>
+
+            <div>
+              <p class="text-[11px] text-sageMuted">Authorized By</p>
+              <p class="text-[13px] font-medium text-forest mt-0.5">Kai Roemmelt &middot; CEO, Udacity</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Verification Link Bar -->
+        <div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p id="certModalUrlText" class="text-[11.5px] text-sageMuted font-mono truncate">
+            www.udacity.com/certificate/...
+          </p>
+          <a
+            id="certModalVerifyLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group inline-flex items-center justify-center gap-2 bg-forest hover:bg-forestHover text-white text-[13px] font-medium px-4 py-2 rounded-md transition-colors shrink-0"
+          >
+            <span>Open Official Verification</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 16 16" fill="none">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SUBTLE TOAST FEEDBACK ==================== -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-2 transition-all duration-200"
+  >
+    <div class="bg-forest text-white text-[13px] font-medium px-4 py-2.5 rounded-lg shadow-lg flex items-center gap-2.5">
+      <span class="w-2 h-2 rounded-full bg-emeraldBright"></span>
+      <span id="toastMessage">Downloading James_Gatheru_CV.pdf...</span>
+    </div>
+  </div>
+
+  <!-- ==================== INTERACTIVE SCRIPT ==================== -->
+  <script>
+    (function () {
+      // 1. Portfolio Tabs Logic
+      const tabButtons = document.querySelectorAll('.portfolio-tab');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+
+      function activateTab(targetTabName) {
+        tabButtons.forEach((btn) => {
+          const isMatch = btn.dataset.tab === targetTabName;
+          const indicator = btn.querySelector('.tab-indicator');
+
+          btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          if (isMatch) {
+            btn.classList.remove('font-normal', 'text-sageMuted');
+            btn.classList.add('font-semibold', 'text-forest');
+            if (indicator) indicator.classList.remove('opacity-0');
+          } else {
+            btn.classList.remove('font-semibold', 'text-forest');
+            btn.classList.add('font-normal', 'text-sageMuted');
+            if (indicator) indicator.classList.add('opacity-0');
+          }
+        });
+
+        tabPanels.forEach((panel) => {
+          const isMatch = panel.id === `panel-${targetTabName}`;
+          if (isMatch) {
+            panel.hidden = false;
+            panel.classList.remove('tab-panel-animate');
+            void panel.offsetWidth; // trigger reflow for smooth animation
+            panel.classList.add('tab-panel-animate');
+          } else {
+            panel.hidden = true;
+          }
+        });
+      }
+
+      tabButtons.forEach((btn) => {
+        btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+      });
+
+      // 2. Toast Notification Helper
+      const toastBanner = document.getElementById('toastBanner');
+      const toastMessage = document.getElementById('toastMessage');
+      let toastTimer = null;
+
+      function showToast(message) {
+        toastMessage.textContent = message;
+        toastBanner.classList.remove('opacity-0', 'translate-y-2');
+        toastBanner.classList.add('opacity-100', 'translate-y-0');
+
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBanner.classList.remove('opacity-100', 'translate-y-0');
+          toastBanner.classList.add('opacity-0', 'translate-y-2');
+        }, 3000);
+      }
+
+      // Download CV feedback (preserves native <a href="/James_Gatheru_CV.pdf" download> behavior)
+      const downloadCvBtn = document.getElementById('downloadCvBtn');
+      if (downloadCvBtn) {
+        downloadCvBtn.addEventListener('click', () => {
+          showToast('Initiating download: James_Gatheru_CV.pdf');
+        });
+      }
+
+      // 3. Contact Modal Logic
+      const contactModal = document.getElementById('contactModal');
+      const openContactBtn = document.getElementById('openContactBtn');
+      const closeContactBtn = document.getElementById('closeContactBtn');
+      const contactModalBackdrop = document.getElementById('contactModalBackdrop');
+
+      function openModal(modalEl) {
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal(modalEl) {
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      openContactBtn.addEventListener('click', () => openModal(contactModal));
+      closeContactBtn.addEventListener('click', () => closeModal(contactModal));
+      contactModalBackdrop.addEventListener('click', () => closeModal(contactModal));
+
+      // Clipboard Copy Buttons inside Contact Modal (iFrame-safe fallback)
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const textToCopy = btn.getAttribute('data-copy-text');
+          const textarea = document.createElement('textarea');
+          textarea.value = textToCopy;
+          textarea.style.position = 'fixed';
+          textarea.style.opacity = '0';
+          document.body.appendChild(textarea);
+          textarea.select();
+
+          try {
+            document.execCommand('copy');
+            const originalLabel = btn.textContent;
+            btn.textContent = 'Copied!';
+            btn.classList.add('bg-forest', 'text-white', 'border-forest');
+            setTimeout(() => {
+              btn.textContent = originalLabel;
+              btn.classList.remove('bg-forest', 'text-white', 'border-forest');
+            }, 1800);
+          } catch (err) {
+            showToast('Copied: ' + textToCopy);
+          } finally {
+            document.body.removeChild(textarea);
+          }
+        });
+      });
+
+      // 4. Certificate Preview Modal Logic
+      const certData = {
+        'cert-1': {
+          type: 'Verified Certificate of Nanodegree Program Completion',
+          name: 'Future AWS AI Programmer',
+          partner: 'Nanodegree Program',
+          date: 'October 10, 2026',
+          summary: 'Udacity has confirmed successful completion of all required projects and coursework in the Future AWS AI Programmer Nanodegree program.',
+          url: 'https://www.udacity.com/certificate/e/cf800d3a-900d-11f1-afc4-4f259f81a109',
+          displayUrl: 'www.udacity.com/certificate/e/cf800d3a-900d-11f1-afc4-4f259f81a109',
+        },
+        'cert-2': {
+          type: 'Verified Certificate of Course Completion',
+          name: 'AWS AI Practitioner Challenge',
+          partner: 'Part of Accenture',
+          date: 'April 20, 2026',
+          summary: 'Udacity has confirmed participation and completion of this program in partnership with Accenture.',
+          url: 'https://www.udacity.com/certificate/e/e339c046-3450-11f1-990e-d779a38b2f24',
+          displayUrl: 'www.udacity.com/certificate/e/e339c046-3450-11f1-990e-d779a38b2f24',
+        },
+      };
+
+      const certModal = document.getElementById('certModal');
+      const closeCertBtn = document.getElementById('closeCertBtn');
+      const certModalBackdrop = document.getElementById('certModalBackdrop');
+
+      document.querySelectorAll('[data-cert-modal]').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const cert = certData[trigger.getAttribute('data-cert-modal')];
+          if (!cert) return;
+
+          document.getElementById('certModalType').textContent = cert.type;
+          document.getElementById('certModalName').textContent = cert.name;
+          document.getElementById('certModalPartner').textContent = cert.partner;
+          document.getElementById('certModalDate').textContent = cert.date;
+          document.getElementById('certModalSummary').textContent = cert.summary;
+          document.getElementById('certModalUrlText').textContent = cert.displayUrl;
+          document.getElementById('certModalVerifyLink').href = cert.url;
+
+          openModal(certModal);
+        });
+      });
+
+      closeCertBtn.addEventListener('click', () => closeModal(certModal));
+      certModalBackdrop.addEventListener('click', () => closeModal(certModal));
+
+      // Global Escape key handler for active modals
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (!contactModal.classList.contains('hidden')) closeModal(contactModal);
+          if (!certModal.classList.contains('hidden')) closeModal(certModal);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
